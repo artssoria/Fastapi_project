@@ -1,0 +1,69 @@
+# Archivos y directorios de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Entorno virtual
+venv/
+env/
+.venv/
+.env/
+
+# Archivos de entorno
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Archivos de dependencias
+pipdeptree.txt
+requirements.txt.bak
+
+# Archivos de configuración de IDE/Editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de logs
+*.log
+logs/
+*.log.*
+
+# Archivos de pruebas y cobertura
+.coverage
+coverage.*
+.tox/
+.pytest_cache/
+htmlcov/
+
+# Archivos generados por FastAPI/Uvicorn
+*.sqlite3
+*.db
+
+# Archivos de compilación y distribución
+dist/
+build/
+*.egg-info/
+
+# Archivos temporales
+*.bak
+*.swp
+*~
+
+# Directorios de datos sensibles
+data/
+uploads/
+
+# Archivos de configuración de Docker
+docker-compose.override.yml
+*.dockerignore
+
+# Archivos de documentación generada
+docs/_build/
